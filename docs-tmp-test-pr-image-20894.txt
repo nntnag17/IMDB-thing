@@ -1,0 +1,1 @@
+# Throwaway test PR for image embedding verification 20894; do not merge.
